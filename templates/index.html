@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}ResumeIQ | Analyze{% endblock %}{% block content %}
+<section class="hero"><small>✦ CAREER TOOLKIT FOR STUDENTS</small><h1>Make your resume <em>ready for opportunity.</em></h1><p>Compare your resume with a job description, discover skill gaps and get practical improvement suggestions.</p></section>
+<section class="panel"><div class="panel-head"><div><small>START YOUR ANALYSIS</small><h2>Upload your resume</h2></div><span class="pill">01 / 01</span></div>
+<form method="post" enctype="multipart/form-data" id="analyzeForm">
+<label class="label" for="resume">Resume file <span>PDF · Max 5 MB</span></label>
+<label class="drop" id="dropZone" for="resume"><input id="resume" name="resume" type="file" accept=".pdf,application/pdf" required><b class="upload-icon">↑</b><strong id="fileName">Choose your resume PDF</strong><small id="fileHint">Click to browse or drag and drop</small></label>
+<label class="label" for="job_description">Job description <span>Required</span></label><textarea id="job_description" name="job_description" rows="8" required placeholder="Paste the job description here...&#10;&#10;Example: We are looking for a Python developer with Flask, SQL, REST APIs, Git and problem-solving skills."></textarea><div class="foot"><small>Include responsibilities and required skills for better comparison.</small><small id="charCount">0 characters</small></div>
+<p class="privacy">✓ Your PDF is processed for this analysis and deleted from the server afterward.</p><button class="primary" id="submitBtn" type="submit">Analyze my resume <b>→</b></button></form></section>
+<section class="features"><div><b>01</b><strong>Skill matching</strong><small>See relevant and missing skills.</small></div><div><b>02</b><strong>Resume insights</strong><small>Check important resume sections.</small></div><div><b>03</b><strong>Actionable tips</strong><small>Get suggestions to improve.</small></div></section>{% endblock %}
